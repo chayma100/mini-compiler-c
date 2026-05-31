@@ -1,0 +1,14 @@
+# Compiled binary
+compiler
+
+# Object files
+*.o
+
+# macOS
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
